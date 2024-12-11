@@ -1,0 +1,3 @@
+The original power supply supplied with the turtle also doubles as a charger. The rating of the original PSU is 19V @ 500mA. Whilst this is good for charging the turtle, it’s not so good for the control box (which gets really hot). I would suggest that, if you have an original power supply, you only use it for charging and power the control box from 6-9Vs. My Turtle’s control box is powered from a 6V @ 500mA power supply.
+
+The DC jack connecting the power supply to the control board should be centre-positive.
