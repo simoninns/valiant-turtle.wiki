@@ -1,14 +1,3 @@
-# Documentation
-![Logo](./acornsoft_docs/Acornsoft Logo - Logo on the BBC Microcomputer and Acorn Electron.pdf)
-
-![Introduction to Logo](./acornsoft_docs/Acornsoft Logo - Introduction to Logo on the BBC Microcomputer and Acorn Electron.pdf)
-
-![Extensions and examples](./acornsoft_docs/Acornsoft Logo - Extensions and examples.pdf)
-
-![Extensions and examples leaflet](./acornsoft_docs/Acornsoft Logo - Extensions and examples leaflet.pdf)
-
-![Inserting the Logo ROMs leaflet](./acornsoft_docs/Acornsoft Logo - Inserting the Logo ROMs leaflet.pdf)
-
 # Extension reference
 ## VALIANT
 This is the extension for the VALIANT floor turtle. It supports standard primitives for floor turtles, namely :
